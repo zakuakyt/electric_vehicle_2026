@@ -13,7 +13,6 @@ A four-wheel, Arduino-controlled prototype that pushes a bottle past a target li
 | Rear reference to pusher face | 0.50 m |
 | Requested start-to-stop time | 10.0 s |
 
-These values are configuration defaults. Actual position, timing and bottle placement are measured during field testing.
 
 ## Get started
 
